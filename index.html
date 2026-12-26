@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>جيم زون | منصة ألعاب الكونسول، PC، الموبايل والـ ROMs</title>
+  <title>جيم زون | منصة ألعاب PlayStation, Xbox, PC, Android & ROMs</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     :root {
@@ -36,7 +36,6 @@
       padding-bottom: 40px;
     }
 
-    /* هيدر الصفحة */
     header {
       background: rgba(14, 22, 38, 0.95);
       backdrop-filter: blur(12px);
@@ -162,14 +161,12 @@
       font-size: 0.75rem;
     }
 
-    /* المحتوى الرئيسي */
     .container {
       max-width: 1200px;
       margin: 16px auto;
       padding: 0 16px;
     }
 
-    /* البانر الترحيبي */
     .hero {
       background: linear-gradient(135deg, #101931 0%, #080d19 100%);
       border: 1px solid var(--border);
@@ -179,17 +176,6 @@
       text-align: center;
       position: relative;
       overflow: hidden;
-    }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 60%);
-      pointer-events: none;
     }
 
     .hero h1 {
@@ -206,25 +192,21 @@
       margin: 0 auto;
     }
 
-    /* شريط المنصات والتبويبات */
+    /* شريط المنصات */
     .platform-tabs {
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 8px;
+      padding-bottom: 10px;
       margin-bottom: 20px;
-      scrollbar-width: none;
-    }
-
-    .platform-tabs::-webkit-scrollbar {
-      display: none;
+      scrollbar-width: thin;
     }
 
     .tab-btn {
       background: var(--surface);
       color: var(--muted);
       border: 1px solid var(--border);
-      padding: 10px 16px;
+      padding: 8px 16px;
       border-radius: 99px;
       cursor: pointer;
       white-space: nowrap;
@@ -248,7 +230,6 @@
       box-shadow: 0 0 12px rgba(59, 130, 246, 0.3);
     }
 
-    /* شبكة الألعاب */
     .games-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
@@ -290,16 +271,16 @@
       padding: 4px 8px;
       border-radius: 6px;
       z-index: 5;
-      display: flex;
-      align-items: center;
-      gap: 4px;
     }
 
-    .badge.ps { color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
-    .badge.xbox { color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.3); }
-    .badge.nintendo { color: #f87171; border: 1px solid rgba(248, 113, 113, 0.3); }
-    .badge.pc { color: #a78bfa; border: 1px solid rgba(167, 139, 250, 0.3); }
-    .badge.mobile { color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.3); }
+    .badge.ps5 { color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
+    .badge.ps4 { color: #60a5fa; border: 1px solid rgba(96, 165, 250, 0.3); }
+    .badge.ps3 { color: #818cf8; border: 1px solid rgba(129, 140, 248, 0.3); }
+    .badge.ps2 { color: #a78bfa; border: 1px solid rgba(167, 139, 250, 0.3); }
+    .badge.ps1 { color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.3); }
+    .badge.xbox360 { color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.3); }
+    .badge.pc { color: #f472b6; border: 1px solid rgba(244, 114, 182, 0.3); }
+    .badge.android { color: #a3e635; border: 1px solid rgba(163, 230, 53, 0.3); }
     .badge.roms { color: #22d3ee; border: 1px solid rgba(34, 211, 238, 0.3); }
 
     .game-img-box {
@@ -382,7 +363,7 @@
       color: #fff;
     }
 
-    /* سلة التسوق (Modal) */
+    /* سلة التسوق */
     .cart-overlay {
       position: fixed;
       top: 0; left: 0; right: 0; bottom: 0;
@@ -395,9 +376,7 @@
       padding: 16px;
     }
 
-    .cart-overlay.active {
-      display: flex;
-    }
+    .cart-overlay.active { display: flex; }
 
     .cart-modal {
       background: var(--surface);
@@ -417,14 +396,6 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-    }
-
-    .cart-header h2 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 8px;
     }
 
     .close-modal {
@@ -453,10 +424,7 @@
       color: var(--muted);
     }
 
-    .empty-cart i {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
-    }
+    .empty-cart i { font-size: 2.5rem; margin-bottom: 10px; }
 
     .cart-item {
       display: flex;
@@ -468,36 +436,11 @@
       border: 1px solid var(--border);
     }
 
-    .item-details {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .item-title {
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-
-    .item-platform {
-      font-size: 0.72rem;
-      color: var(--muted);
-    }
-
-    .item-price {
-      font-weight: 700;
-      color: var(--accent-green);
-      font-size: 0.9rem;
-    }
-
-    .remove-item {
-      background: none;
-      border: none;
-      color: var(--accent-red);
-      cursor: pointer;
-      font-size: 1rem;
-      padding: 4px;
-    }
+    .item-details { display: flex; flex-direction: column; gap: 2px; }
+    .item-title { font-weight: 600; font-size: 0.9rem; }
+    .item-platform { font-size: 0.72rem; color: var(--muted); }
+    .item-price { font-weight: 700; color: var(--accent-green); font-size: 0.9rem; }
+    .remove-item { background: none; border: none; color: var(--accent-red); cursor: pointer; font-size: 1rem; }
 
     .cart-footer {
       padding: 16px;
@@ -535,7 +478,7 @@
       <div class="search-and-cart">
         <div class="search-wrapper">
           <i class="fa-solid fa-magnifying-glass"></i>
-          <input type="text" id="searchInput" class="search-box" placeholder="ابحث عن ألعاب، ROMs، أو منصات...">
+          <input type="text" id="searchInput" class="search-box" placeholder="ابحث عن ألعاب، ROMs، أو منصة معينة...">
         </div>
         <button class="cart-btn" id="cartBtn">
           <i class="fa-solid fa-shopping-cart"></i>
@@ -547,42 +490,27 @@
   </header>
 
   <main class="container">
-    <!-- البانر الترحيبي -->
     <section class="hero">
-      <h1>موسوعة ألعاب الكونسول، PC، الموبايل والـ ROMs</h1>
-      <p>تصفح وحمّل أقوى الألعاب لجميع المنصات: PlayStation, Xbox, Nintendo, PC, Android, iOS ومحاكيات Retro ROMs</p>
+      <h1>مكتبة الألعاب الشاملة</h1>
+      <p>تصفح وحمل ألعاب PlayStation (1-5)، Xbox 360، PC، أندرويد، وملفات ROMs لجميع المحاكيات في مكان واحد!</p>
     </section>
 
-    <!-- تبويبات التصفية -->
     <div class="platform-tabs" id="tabsContainer">
-      <button class="tab-btn active" data-platform="all">
-        <i class="fa-solid fa-border-all"></i> الكل
-      </button>
-      <button class="tab-btn" data-platform="PS">
-        <i class="fa-brands fa-playstation"></i> PlayStation 5
-      </button>
-      <button class="tab-btn" data-platform="Xbox">
-        <i class="fa-brands fa-xbox"></i> Xbox Series
-      </button>
-      <button class="tab-btn" data-platform="Switch">
-        <i class="fa-solid fa-toggle-on"></i> Nintendo Switch
-      </button>
-      <button class="tab-btn" data-platform="PC">
-        <i class="fa-solid fa-desktop"></i> PC Games
-      </button>
-      <button class="tab-btn" data-platform="Mobile">
-        <i class="fa-solid fa-mobile-screen-button"></i> Mobile (Android/iOS)
-      </button>
-      <button class="tab-btn" data-platform="ROMs">
-        <i class="fa-solid fa-floppy-disk"></i> ROMs (Retro)
-      </button>
+      <button class="tab-btn active" data-platform="all"><i class="fa-solid fa-border-all"></i> الكل</button>
+      <button class="tab-btn" data-platform="PS5"><i class="fa-brands fa-playstation"></i> PS5</button>
+      <button class="tab-btn" data-platform="PS4"><i class="fa-brands fa-playstation"></i> PS4</button>
+      <button class="tab-btn" data-platform="PS3"><i class="fa-brands fa-playstation"></i> PS3</button>
+      <button class="tab-btn" data-platform="PS2"><i class="fa-brands fa-playstation"></i> PS2</button>
+      <button class="tab-btn" data-platform="PS1"><i class="fa-brands fa-playstation"></i> PS1</button>
+      <button class="tab-btn" data-platform="Xbox360"><i class="fa-brands fa-xbox"></i> Xbox 360</button>
+      <button class="tab-btn" data-platform="PC"><i class="fa-solid fa-desktop"></i> PC</button>
+      <button class="tab-btn" data-platform="Android"><i class="fa-brands fa-android"></i> Android</button>
+      <button class="tab-btn" data-platform="ROMs"><i class="fa-solid fa-floppy-disk"></i> ROMs (Retro)</button>
     </div>
 
-    <!-- شبكة الألعاب -->
     <div class="games-grid" id="gamesGrid"></div>
   </main>
 
-  <!-- نافذة السلة -->
   <div class="cart-overlay" id="cartOverlay">
     <div class="cart-modal">
       <div class="cart-header">
@@ -602,54 +530,43 @@
           <span>الإجمالي:</span>
           <span id="cartTotal">$0.00</span>
         </div>
-        <button class="checkout-btn" id="checkoutBtn">إتمام الطلب وتأكيد الشراء</button>
+        <button class="checkout-btn" id="checkoutBtn">إتمام الطلب</button>
       </div>
     </div>
   </div>
 
   <script>
-    // قاعدة بيانات شاملة للألعاب لجميع المنصات
     const gamesDatabase = [
-      // === ألعاب كونسول (PlayStation 5) ===
-      { id: 1, title: "Grand Theft Auto V: Enhanced", platform: "PS", platformText: "PS5", price: 39.99, badgeClass: "ps", icon: "🚗", meta: "أكشن / عالم مفتوح" },
-      { id: 2, title: "Call of Duty: Black Ops 6", platform: "PS", platformText: "PS5", price: 69.99, badgeClass: "ps", icon: "🎯", meta: "شوتر / أونلاين" },
-      { id: 3, title: "Spider-Man 2", platform: "PS", platformText: "PS5", price: 59.99, badgeClass: "ps", icon: "🕷️", meta: "مغامرات / بطل خارق" },
-      { id: 4, title: "God of War Ragnarök", platform: "PS", platformText: "PS5", price: 49.99, badgeClass: "ps", icon: "🪓", meta: "أكشن / مغامرات" },
-      { id: 5, title: "EA SPORTS FC 25", platform: "PS", platformText: "PS5", price: 69.99, badgeClass: "ps", icon: "⚽", meta: "رياضة / كرة قدم" },
-
-      // === ألعاب كونسول (Xbox Series X/S) ===
-      { id: 6, title: "Halo Infinite", platform: "Xbox", platformText: "Xbox Series", price: 34.99, badgeClass: "xbox", icon: "🚀", meta: "تصويب / خيال علمي" },
-      { id: 7, title: "Forza Horizon 5", platform: "Xbox", platformText: "Xbox Series", price: 49.99, badgeClass: "xbox", icon: "🏎️", meta: "سباقات / عالم مفتوح" },
-      { id: 8, title: "Starfield", platform: "Xbox", platformText: "Xbox Series", price: 59.99, badgeClass: "xbox", icon: "🌌", meta: "آر بي جي / فضاء" },
-      { id: 9, title: "Tekken 8", platform: "Xbox", platformText: "Xbox Series", price: 59.99, badgeClass: "xbox", icon: "🥊", meta: "قتال / منافسة" },
-
-      // === ألعاب كونسول (Nintendo Switch) ===
-      { id: 10, title: "Zelda: Tears of the Kingdom", platform: "Switch", platformText: "Nintendo Switch", price: 69.99, badgeClass: "nintendo", icon: "⚔️", meta: "مغامرات / عالم مفتوح" },
-      { id: 11, title: "Super Mario Bros. Wonder", platform: "Switch", platformText: "Nintendo Switch", price: 54.99, badgeClass: "nintendo", icon: "🍄", meta: "بلاتفورمر / مغامرات" },
-      { id: 12, title: "Mario Kart 8 Deluxe", platform: "Switch", platformText: "Nintendo Switch", price: 49.99, badgeClass: "nintendo", icon: "🏎️", meta: "سباقات جماعية" },
-      { id: 13, title: "Pokémon Scarlet & Violet", platform: "Switch", platformText: "Nintendo Switch", price: 52.99, badgeClass: "nintendo", icon: "⚡", meta: "مغامرات / RPG" },
-
-      // === ألعاب PC ===
-      { id: 14, title: "Cyberpunk 2077: Phantom Liberty", platform: "PC", platformText: "PC Games", price: 44.99, badgeClass: "pc", icon: "🦾", meta: "RPG / عالم مفتوح" },
-      { id: 15, title: "Red Dead Redemption 2", platform: "PC", platformText: "PC Games", price: 29.99, badgeClass: "pc", icon: "🤠", meta: "أكشن / واقعي" },
-      { id: 16, title: "Elden Ring", platform: "PC", platformText: "PC Games", price: 54.99, badgeClass: "pc", icon: "💍", meta: "سولز / مغامرات" },
-      { id: 17, title: "Counter-Strike 2", platform: "PC", platformText: "PC Games", price: 0.00, badgeClass: "pc", icon: "🔫", meta: "مجانية / شوتر" },
-      { id: 18, title: "Minecraft: Java & Bedrock", platform: "PC", platformText: "PC Games", price: 26.99, badgeClass: "pc", icon: "⛏️", meta: "بناء / بقاء" },
-
-      // === ألعاب الموبايل (Mobile Android/iOS) ===
-      { id: 19, title: "PUBG Mobile", platform: "Mobile", platformText: "Android / iOS", price: 0.00, badgeClass: "mobile", icon: "🪂", meta: "باتل رويال" },
-      { id: 20, title: "Genshin Impact", platform: "Mobile", platformText: "Android / iOS", price: 0.00, badgeClass: "mobile", icon: "✨", meta: "RPG / عالم مفتوح" },
-      { id: 21, title: "Call of Duty: Mobile", platform: "Mobile", platformText: "Android / iOS", price: 0.00, badgeClass: "mobile", icon: "🎖️", meta: "تصويب جماعي" },
-      { id: 22, title: "Honor of Kings", platform: "Mobile", platformText: "Android / iOS", price: 0.00, badgeClass: "mobile", icon: "🛡️", meta: "موبا / أونلاين" },
-      { id: 23, title: "eFootball 2025 Mobile", platform: "Mobile", platformText: "Android / iOS", price: 0.00, badgeClass: "mobile", icon: "⚽", meta: "كرة قدم" },
-
-      // === ألعاب محاكيات ROMs (Retro) ===
-      { id: 24, title: "Super Mario World (SNES ROM)", platform: "ROMs", platformText: "Retro ROM", price: 0.00, badgeClass: "roms", icon: "🦖", meta: "محاكي SNES" },
-      { id: 25, title: "Pokemon Emerald (GBA ROM)", platform: "ROMs", platformText: "Retro ROM", price: 0.00, badgeClass: "roms", icon: "🐉", meta: "محاكي GBA" },
-      { id: 26, title: "God of War: Chains of Olympus (PSP ISO)", platform: "ROMs", platformText: "PSP ROM", price: 0.00, badgeClass: "roms", icon: "⚔️", meta: "محاكي PPSSPP" },
-      { id: 27, title: "Tekken 3 (PS1 ISO)", platform: "ROMs", platformText: "PS1 ROM", price: 0.00, badgeClass: "roms", icon: "🥋", meta: "محاكي PS1" },
-      { id: 28, title: "Resident Evil 4 (PS2 ISO)", platform: "ROMs", platformText: "PS2 ROM", price: 0.00, badgeClass: "roms", icon: "👁️", meta: "محاكي PCSX2" },
-      { id: 29, title: "The Legend of Zelda: Ocarina of Time (N64)", platform: "ROMs", platformText: "N64 ROM", price: 0.00, badgeClass: "roms", icon: "🎺", meta: "محاكي N64" }
+      // PS5
+      { id: 1, title: "GTA V: Enhanced", platform: "PS5", platformText: "PS5", price: 39.99, badgeClass: "ps5", icon: "🚗", meta: "أكشن / عالم مفتوح" },
+      { id: 2, title: "Call of Duty: Black Ops 6", platform: "PS5", platformText: "PS5", price: 69.99, badgeClass: "ps5", icon: "🎯", meta: "تصويب / أونلاين" },
+      { id: 3, title: "Spider-Man 2", platform: "PS5", platformText: "PS5", price: 59.99, badgeClass: "ps5", icon: "🕷️", meta: "بطل خارق / مغامرة" },
+      // PS4
+      { id: 4, title: "The Last of Us Part II", platform: "PS4", platformText: "PS4", price: 29.99, badgeClass: "ps4", icon: "🧟", meta: "قصة / بقاء" },
+      { id: 5, title: "God of War (2018)", platform: "PS4", platformText: "PS4", price: 19.99, badgeClass: "ps4", icon: "🪓", meta: "أكشن / مغامرات" },
+      { id: 6, title: "Red Dead Redemption 2", platform: "PS4", platformText: "PS4", price: 24.99, badgeClass: "ps4", icon: "🤠", meta: "عالم مفتوح / أكشن" },
+      // PS3
+      { id: 7, title: "GTA IV Complete Edition", platform: "PS3", platformText: "PS3", price: 14.99, badgeClass: "ps3", icon: "🚕", meta: "عالم مفتوح" },
+      { id: 8, title: "Uncharted 2: Among Thieves", platform: "PS3", platformText: "PS3", price: 9.99, badgeClass: "ps3", icon: "💎", meta: "مغامرات / كنوز" },
+      // PS2
+      { id: 9, title: "GTA San Andreas", platform: "PS2", platformText: "PS2", price: 0.00, badgeClass: "ps2", icon: "🚲", meta: "عالم مفتوح / كلاسيك" },
+      { id: 10, title: "PES 6 (Option File 2025)", platform: "PS2", platformText: "PS2", price: 0.00, badgeClass: "ps2", icon: "⚽", meta: "كرة قدم كلاسيك" },
+      // PS1
+      { id: 11, title: "Crash Bandicoot 3: Warped", platform: "PS1", platformText: "PS1", price: 0.00, badgeClass: "ps1", icon: "🦊", meta: "بلاتفورم كلاسيك" },
+      { id: 12, title: "Resident Evil 3: Nemesis", platform: "PS1", platformText: "PS1", price: 0.00, badgeClass: "ps1", icon: "🧟", meta: "رعب بقاء" },
+      // Xbox 360
+      { id: 13, title: "Halo 3", platform: "Xbox360", platformText: "Xbox 360", price: 12.99, badgeClass: "xbox360", icon: "🚀", meta: "شوتر كلاسيك" },
+      { id: 14, title: "Gears of War 2", platform: "Xbox360", platformText: "Xbox 360", price: 9.99, badgeClass: "xbox360", icon: "⚙️", meta: "أكشن / تصويب" },
+      // PC
+      { id: 15, title: "Cyberpunk 2077", platform: "PC", platformText: "PC", price: 49.99, badgeClass: "pc", icon: "🦾", meta: "RPG / عالم مفتوح" },
+      { id: 16, title: "Minecraft PC Edition", platform: "PC", platformText: "PC", price: 26.99, badgeClass: "pc", icon: "⛏️", meta: "بناء وبقاء" },
+      // Android
+      { id: 17, title: "Minecraft Mobile", platform: "Android", platformText: "Android", price: 6.99, badgeClass: "android", icon: "📱", meta: "مغامرات / بناء" },
+      { id: 18, title: "GTA: Vice City Definitive", platform: "Android", platformText: "Android", price: 4.99, badgeClass: "android", icon: "🌴", meta: "أكشن / جوال" },
+      // ROMs (Retro)
+      { id: 19, title: "Pokemon Emerald (GBA ROM)", platform: "ROMs", platformText: "GBA ROM", price: 0.00, badgeClass: "roms", icon: "🐉", meta: "محاكي GBA" },
+      { id: 20, title: "Super Mario World (SNES ROM)", platform: "ROMs", platformText: "SNES ROM", price: 0.00, badgeClass: "roms", icon: "🍄", meta: "محاكي SNES" },
+      { id: 21, title: "God of War: Chains of Olympus (PSP ISO)", platform: "ROMs", platformText: "PSP ROM", price: 0.00, badgeClass: "roms", icon: "⚔️", meta: "محاكي PPSSPP" }
     ];
 
     let cart = [];
@@ -666,11 +583,9 @@
     const cartTotal = document.getElementById("cartTotal");
     const checkoutBtn = document.getElementById("checkoutBtn");
 
-    // دالة عرض الألعاب
     function renderGames() {
       const searchTerm = searchInput.value.toLowerCase().trim();
-      
-      const filteredGames = gamesDatabase.filter(game => {
+      const filtered = gamesDatabase.filter(game => {
         const matchesPlatform = currentPlatform === "all" || game.platform === currentPlatform;
         const matchesSearch = game.title.toLowerCase().includes(searchTerm) || 
                               game.platformText.toLowerCase().includes(searchTerm) ||
@@ -678,36 +593,30 @@
         return matchesPlatform && matchesSearch;
       });
 
-      if (filteredGames.length === 0) {
+      if (filtered.length === 0) {
         gamesGrid.innerHTML = `
           <div style="grid-column: 1/-1; text-align: center; padding: 40px 10px; color: var(--muted);">
             <i class="fa-solid fa-face-frown" style="font-size: 2.5rem; margin-bottom: 12px;"></i>
-            <p>لم يتم العثور على ألعاب تطابق بحثك</p>
+            <p>لم يتم العثور على ألعاب</p>
           </div>
         `;
         return;
       }
 
-      gamesGrid.innerHTML = filteredGames.map(game => {
+      gamesGrid.innerHTML = filtered.map(game => {
         const displayPrice = game.price === 0 ? "مجاناً" : `$${game.price.toFixed(2)}`;
         const priceClass = game.price === 0 ? "game-price free" : "game-price";
         
         return `
           <div class="game-card">
             <span class="badge ${game.badgeClass}">${game.platformText}</span>
-            <div class="game-img-box">
-              <span class="game-icon-visual">${game.icon}</span>
-            </div>
+            <div class="game-img-box"><span class="game-icon-visual">${game.icon}</span></div>
             <div class="game-info">
               <h3 class="game-title">${game.title}</h3>
-              <div class="game-meta">
-                <i class="fa-solid fa-tags"></i> ${game.meta}
-              </div>
+              <div class="game-meta"><i class="fa-solid fa-tags"></i> ${game.meta}</div>
               <div class="game-price-row">
                 <span class="${priceClass}">${displayPrice}</span>
-                <button class="buy-btn" onclick="addToCart(${game.id})" title="أضف إلى السلة">
-                  <i class="fa-solid fa-cart-plus"></i>
-                </button>
+                <button class="buy-btn" onclick="addToCart(${game.id})"><i class="fa-solid fa-cart-plus"></i></button>
               </div>
             </div>
           </div>
@@ -715,93 +624,59 @@
       }).join("");
     }
 
-    // إضافة للسلة
     function addToCart(id) {
       const game = gamesDatabase.find(g => g.id === id);
       cart.push(game);
       updateCartUI();
-      
-      // تأثير بصري خفيف على زر السلة
-      cartBtn.style.transform = "scale(1.1)";
-      setTimeout(() => cartBtn.style.transform = "scale(1)", 200);
     }
 
-    // حذف من السلة
     function removeFromCart(index) {
       cart.splice(index, 1);
       updateCartUI();
     }
 
-    // تحديث السلة
     function updateCartUI() {
       cartCount.textContent = cart.length;
-
       if (cart.length === 0) {
-        cartItemsList.innerHTML = `
-          <div class="empty-cart">
-            <i class="fa-solid fa-cart-shopping"></i>
-            <p>السلة فارغة حالياً</p>
-          </div>
-        `;
+        cartItemsList.innerHTML = `<div class="empty-cart"><i class="fa-solid fa-cart-shopping"></i><p>السلة فارغة</p></div>`;
         cartTotal.textContent = "$0.00";
         return;
       }
 
-      cartItemsList.innerHTML = cart.map((item, index) => {
-        const displayPrice = item.price === 0 ? "مجاناً" : `$${item.price.toFixed(2)}`;
-        return `
-          <div class="cart-item">
-            <div class="item-details">
-              <span class="item-title">${item.title}</span>
-              <span class="item-platform">${item.platformText}</span>
-              <span class="item-price">${displayPrice}</span>
-            </div>
-            <button class="remove-item" onclick="removeFromCart(${index})">
-              <i class="fa-solid fa-trash-can"></i>
-            </button>
+      cartItemsList.innerHTML = cart.map((item, index) => `
+        <div class="cart-item">
+          <div class="item-details">
+            <span class="item-title">${item.title}</span>
+            <span class="item-platform">${item.platformText}</span>
+            <span class="item-price">${item.price === 0 ? "مجاناً" : `$${item.price.toFixed(2)}`}</span>
           </div>
-        `;
-      }).join("");
+          <button class="remove-item" onclick="removeFromCart(${index})"><i class="fa-solid fa-trash-can"></i></button>
+        </div>
+      `).join("");
 
       const total = cart.reduce((sum, item) => sum + item.price, 0);
       cartTotal.textContent = `$${total.toFixed(2)}`;
     }
 
-    // التحكم في التبويبات
     tabsContainer.addEventListener("click", (e) => {
       const btn = e.target.closest(".tab-btn");
       if (!btn) return;
-
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
-
       currentPlatform = btn.dataset.platform;
       renderGames();
     });
 
-    // البحث الفوري
     searchInput.addEventListener("input", renderGames);
-
-    // فتح وإغلاق السلة
     cartBtn.addEventListener("click", () => cartOverlay.classList.add("active"));
     closeCart.addEventListener("click", () => cartOverlay.classList.remove("active"));
-    cartOverlay.addEventListener("click", (e) => {
-      if (e.target === cartOverlay) cartOverlay.classList.remove("active");
-    });
-
-    // إتمام الطلب
+    cartOverlay.addEventListener("click", (e) => { if (e.target === cartOverlay) cartOverlay.classList.remove("active"); });
     checkoutBtn.addEventListener("click", () => {
-      if (cart.length === 0) {
-        alert("السلة فارغة! أضف بعض الألعاب أولاً.");
-        return;
-      }
-      alert("تم استلام طلبك بنجاح! شكراً لتسوقك من جيم زون.");
-      cart = [];
-      updateCartUI();
-      cartOverlay.classList.remove("active");
+      if (cart.length === 0) return alert("السلة فارغة!");
+      alert("تم إرسال الطلب بنجاح!");
+      cart = []; updateCartUI(); cartOverlay.classList.remove("active");
     });
 
-    // التشغيل الأولي
     renderGames();
   </script>
 </body>
